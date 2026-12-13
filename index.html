@@ -6,7 +6,66 @@
   <title>Dakar Découverte</title>
   <link href="./output.css" rel="stylesheet">
 </head>
-<body>
-  <h1 class="text-3xl font-bold text-zinc-600 text-center">Dakar Découverte</h1>
+<body class="bg-sable text-baobab">
+
+  <header class="flex flex-col items-center gap-3 py-4 px-6 bg-baobab sm:flex-row sm:justify-between">
+    <p class="text-xl font-bold text-miel">Dakar Découverte</p>
+    <nav class="flex gap-6 text-sm font-medium text-sable">
+      <a href="index.html" class="underline hover:text-miel focus:text-miel">Accueil</a>
+      <a href="liste.html" class="hover:text-miel focus:text-miel">Lieux</a>
+      <a href="formulaire.html" class="hover:text-miel focus:text-miel">Proposer un lieu</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="py-16 px-6 text-center bg-lagune border-b-4 border-ocre">
+      <h1 class="text-4xl font-bold text-sable">Découvrez Dakar autrement</h1>
+      <p class="mx-auto mt-4 max-w-xl text-lg text-sable">
+        Trouvez des lieux culturels, des espaces de loisirs, des sites naturels et de bonnes adresses de restauration dans la région de Dakar.
+      </p>
+      <div class="flex flex-col items-center gap-4 mt-8 sm:flex-row sm:justify-center">
+        <a href="liste.html" class="btn-dakar">Voir les lieux</a>
+        <a href="formulaire.html" class="btn-dakar-clair">Proposer un lieu</a>
+      </div>
+    </section>
+
+    <section class="py-12 px-6">
+      <h2 class="mb-2 text-2xl font-bold text-center">Lieux à découvrir</h2>
+      <p class="mb-8 text-sm text-center text-lagune">Une sélection pour commencer l’exploration</p>
+
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+
+        <article class="carte-lieu">
+          <p class="text-sm font-bold text-ocre">Culture</p>
+          <h3 class="mt-1 text-lg font-bold">Musée des Civilisations noires</h3>
+          <p class="text-sm text-lagune">Centre-ville, Dakar</p>
+          <p class="mt-2 mb-4 text-sm">Grand musée consacré aux cultures et aux histoires africaines, avec des expositions d’art, d’objets et de création contemporaine.</p>
+          <a href="liste.html" class="self-start mt-auto btn-dakar">En savoir plus</a>
+        </article>
+
+        <article class="carte-lieu">
+          <p class="text-sm font-bold text-ocre">Site naturel</p>
+          <h3 class="mt-1 text-lg font-bold">Parc forestier et zoologique de Hann</h3>
+          <p class="text-sm text-lagune">Hann, Dakar</p>
+          <p class="mt-2 mb-4 text-sm">Vaste espace vert au cœur de la ville, idéal pour une promenade à l’ombre des arbres et une pause nature.</p>
+          <a href="liste.html" class="self-start mt-auto btn-dakar">En savoir plus</a>
+        </article>
+
+        <article class="carte-lieu">
+          <p class="text-sm font-bold text-ocre">Marché et gastronomie</p>
+          <h3 class="mt-1 text-lg font-bold">Marché Kermel</h3>
+          <p class="text-sm text-lagune">Plateau, Dakar</p>
+          <p class="mt-2 mb-4 text-sm">Marché couvert où l’on trouve fruits, poissons, fleurs et produits locaux, dans une ambiance très vivante.</p>
+          <a href="liste.html" class="self-start mt-auto btn-dakar">En savoir plus</a>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-6 px-6 text-sm text-center text-sable bg-baobab">
+    Dakar Découverte, TP Tailwind, LTI 3 DAR
+  </footer>
+
 </body>
 </html>
