@@ -1,1 +1,21 @@
-@import "tailwindcss"; 
+@import "tailwindcss";
+
+@theme {
+  --color-baobab: #3b2f2f;
+  --color-sable: #f6ebd9;
+  --color-ocre: #c8642b;
+  --color-lagune: #1f6f78;
+  --color-miel: #e9b44c;
+}
+
+@layer components {
+  .btn-dakar {
+    @apply inline-block py-2.5 px-6 text-sm font-medium text-center text-sable bg-ocre border border-baobab rounded-lg hover:bg-miel hover:text-baobab focus:bg-miel focus:text-baobab;
+  }
+  .btn-dakar-clair {
+    @apply inline-block py-2.5 px-6 text-sm font-medium text-center text-baobab bg-sable border border-baobab rounded-lg hover:bg-miel focus:bg-miel;
+  }
+  .carte-lieu {
+    @apply flex flex-col p-5 bg-white border border-baobab rounded-lg;
+  }
+}
