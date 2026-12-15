@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proposer un lieu - Dakar Découverte</title>
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-sable text-baobab">
+
+  <header class="flex flex-col items-center gap-3 py-4 px-6 bg-baobab sm:flex-row sm:justify-between">
+    <p class="text-xl font-bold text-miel">Dakar Découverte</p>
+    <nav class="flex gap-6 text-sm font-medium text-sable">
+      <a href="index.html" class="hover:text-miel focus:text-miel">Accueil</a>
+      <a href="liste.html" class="hover:text-miel focus:text-miel">Lieux</a>
+      <a href="formulaire.html" class="underline hover:text-miel focus:text-miel">Proposer un lieu</a>
+    </nav>
+  </header>
+
+  <main class="py-12 px-6">
+    <h1 class="mb-2 text-3xl font-bold text-center">Proposer un lieu</h1>
+    <p class="mb-8 text-sm text-center text-lagune">Vous connaissez une belle adresse à Dakar ? Partagez-la avec les autres visiteurs.</p>
+
+    <form action="#" method="post" class="flex flex-col gap-4 p-6 mx-auto max-w-2xl bg-white border border-baobab rounded-lg">
+
+      <div>
+        <label for="nom" class="block mb-1 text-sm font-medium">Nom du lieu</label>
+        <input type="text" id="nom" name="nom" required class="champ" placeholder="Ex. : Île de la Madeleine">
+      </div>
+
+      <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+        <div>
+          <label for="categorie" class="block mb-1 text-sm font-medium">Catégorie</label>
+          <select id="categorie" name="categorie" required class="champ">
+            <option value="">Choisir une catégorie</option>
+            <option>Culture</option>
+            <option>Site naturel</option>
+            <option>Loisirs</option>
+            <option>Marché et gastronomie</option>
+            <option>Artisanat</option>
+            <option>Restauration</option>
+          </select>
+        </div>
+        <div>
+          <label for="adresse" class="block mb-1 text-sm font-medium">Adresse ou zone</label>
+          <input type="text" id="adresse" name="adresse" required class="champ" placeholder="Ex. : Ouakam, Dakar">
+        </div>
+      </div>
+
+      <div>
+        <label for="description" class="block mb-1 text-sm font-medium">Description</label>
+        <textarea id="description" name="description" rows="5" required class="champ" placeholder="Décrivez le lieu en quelques phrases"></textarea>
+      </div>
+
+      <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+        <div>
+          <label for="horaires" class="block mb-1 text-sm font-medium">Horaires</label>
+          <input type="text" id="horaires" name="horaires" required class="champ" placeholder="Ex. : Tous les jours, 9h à 18h">
+        </div>
+        <div>
+          <label for="image" class="block mb-1 text-sm font-medium">Adresse de l’image (facultatif)</label>
+          <input type="url" id="image" name="image" class="champ" placeholder="https://...">
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-3 mt-2 sm:flex-row sm:justify-end">
+        <a href="liste.html" class="btn-dakar-clair">Annuler</a>
+        <button type="submit" class="btn-dakar cursor-pointer">Proposer ce lieu</button>
+      </div>
+
+    </form>
+  </main>
+
+  <footer class="py-6 px-6 text-sm text-center text-sable bg-baobab">
+    Dakar Découverte, TP Tailwind, LTI 3 DAR
+  </footer>
+
+</body>
+</html>
