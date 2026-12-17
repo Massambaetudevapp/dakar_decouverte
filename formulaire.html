@@ -24,6 +24,21 @@
         <label for="nom" class="block mb-1 text-sm font-medium">Nom du lieu</label>
         <input type="text" id="nom" name="nom" required class="champ" placeholder="Ex. : Île de la Madeleine">
       </div>
+      
+      <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+        <div>
+          <label for="categorie" class="block mb-1 text-sm font-medium">Catégorie</label>
+          <select id="categorie" name="categorie" required class="champ">
+            <option value="">Choisir une catégorie</option>
+            <option>Culture</option>
+            <option>Site naturel</option>
+            <option>Loisirs</option>
+            <option>Marché et gastronomie</option>
+            <option>Artisanat</option>
+            <option>Restauration</option>
+          </select>
+        </div>
+      </div>
     </form>
   </main>
 </body>
